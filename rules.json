@@ -1,0 +1,625 @@
+{
+  "_comment": "SAMPLE RULES. Not verified. Check every rule against its source_url before publishing.",
+  "schema_version": 1,
+  "revision": 1,
+  "is_sample": true,
+  "cities": [
+    {
+      "id": "rome",
+      "name": "Rome",
+      "country": "Italy"
+    },
+    {
+      "id": "milan",
+      "name": "Milan",
+      "country": "Italy"
+    },
+    {
+      "id": "florence",
+      "name": "Florence",
+      "country": "Italy"
+    },
+    {
+      "id": "barcelona",
+      "name": "Barcelona",
+      "country": "Spain"
+    },
+    {
+      "id": "granada",
+      "name": "Granada",
+      "country": "Spain"
+    },
+    {
+      "id": "amsterdam",
+      "name": "Amsterdam",
+      "country": "Netherlands"
+    }
+  ],
+  "sights": [
+    {
+      "id": "colosseum-underground",
+      "name": "Colosseum underground",
+      "city_id": "rome",
+      "time_zone": "Europe/Rome",
+      "official_url": "https://ticketing.colosseo.it/en/",
+      "difficulty": "extreme",
+      "first_slot": "09:00",
+      "have_ready": [
+        "Account created and signed in on the official site, if it offers one",
+        "Payment card, plus a second one in case the first is declined",
+        "Full names exactly as they appear on each traveler's ID",
+        "Two or three time slots you'd be happy with"
+      ],
+      "backups": [
+        {
+          "kind": "official_ticket",
+          "title": "Standard Colosseum entry",
+          "detail": "No underground, but the same monument.",
+          "url": "https://ticketing.colosseo.it/en/"
+        },
+        {
+          "kind": "official_tour",
+          "title": "Official guided visit",
+          "detail": "Check the official site for guided slots.",
+          "url": "https://ticketing.colosseo.it/en/"
+        },
+        {
+          "kind": "next_release",
+          "title": "Try the next release",
+          "detail": "More days or returned tickets may open later."
+        },
+        {
+          "kind": "resale",
+          "title": "Resale tours",
+          "detail": "Sold by third parties, usually for more than the official price. Check what's included."
+        }
+      ]
+    },
+    {
+      "id": "vatican-museums",
+      "name": "Vatican Museums",
+      "city_id": "rome",
+      "time_zone": "Europe/Rome",
+      "official_url": "https://tickets.museivaticani.va/",
+      "difficulty": "hard",
+      "first_slot": "08:00",
+      "closed_weekdays": [
+        "sunday"
+      ],
+      "have_ready": [
+        "Account created and signed in on the official site, if it offers one",
+        "Payment card, plus a second one in case the first is declined",
+        "Full names exactly as they appear on each traveler's ID",
+        "Two or three time slots you'd be happy with"
+      ],
+      "backups": [
+        {
+          "kind": "official_ticket",
+          "title": "Another entry time",
+          "detail": "Later slots often last longer.",
+          "url": "https://tickets.museivaticani.va/"
+        },
+        {
+          "kind": "official_tour",
+          "title": "Official guided tour",
+          "detail": "Sold by the museums themselves.",
+          "url": "https://tickets.museivaticani.va/"
+        },
+        {
+          "kind": "next_release",
+          "title": "Try the next release",
+          "detail": "More days or returned tickets may open later."
+        },
+        {
+          "kind": "resale",
+          "title": "Resale tours",
+          "detail": "Sold by third parties, usually for more than the official price. Check what's included."
+        }
+      ]
+    },
+    {
+      "id": "borghese-gallery",
+      "name": "Borghese Gallery",
+      "city_id": "rome",
+      "time_zone": "Europe/Rome",
+      "official_url": "https://galleriaborghese.cultura.gov.it/en/visita/info-biglietti/",
+      "difficulty": "hard",
+      "first_slot": "09:00",
+      "closed_weekdays": [
+        "monday"
+      ],
+      "have_ready": [
+        "Account created and signed in on the official site, if it offers one",
+        "Payment card, plus a second one in case the first is declined",
+        "Full names exactly as they appear on each traveler's ID",
+        "Two or three time slots you'd be happy with"
+      ],
+      "backups": [
+        {
+          "kind": "official_ticket",
+          "title": "Another two-hour slot",
+          "detail": "Try the last slot of the day.",
+          "url": "https://galleriaborghese.cultura.gov.it/en/visita/info-biglietti/"
+        },
+        {
+          "kind": "official_tour",
+          "title": "Official guided visit",
+          "detail": "Check the gallery's own site.",
+          "url": "https://galleriaborghese.cultura.gov.it/en/visita/info-biglietti/"
+        },
+        {
+          "kind": "next_release",
+          "title": "Try the next release",
+          "detail": "More days or returned tickets may open later."
+        },
+        {
+          "kind": "resale",
+          "title": "Resale tours",
+          "detail": "Sold by third parties, usually for more than the official price. Check what's included."
+        }
+      ]
+    },
+    {
+      "id": "last-supper",
+      "name": "The Last Supper",
+      "city_id": "milan",
+      "time_zone": "Europe/Rome",
+      "official_url": "https://cenacolovinciano.org/en/info/",
+      "difficulty": "extreme",
+      "first_slot": "08:15",
+      "closed_weekdays": [
+        "monday"
+      ],
+      "have_ready": [
+        "Account created and signed in on the official site, if it offers one",
+        "Payment card, plus a second one in case the first is declined",
+        "Full names exactly as they appear on each traveler's ID",
+        "Two or three time slots you'd be happy with"
+      ],
+      "backups": [
+        {
+          "kind": "official_ticket",
+          "title": "Book by phone",
+          "detail": "The official call center sells its own tickets.",
+          "url": "https://cenacolovinciano.org/en/info/"
+        },
+        {
+          "kind": "official_tour",
+          "title": "Official guided visit",
+          "detail": "Check the museum's own site.",
+          "url": "https://cenacolovinciano.org/en/info/"
+        },
+        {
+          "kind": "next_release",
+          "title": "Try the next release",
+          "detail": "More days or returned tickets may open later."
+        },
+        {
+          "kind": "resale",
+          "title": "Resale tours",
+          "detail": "Sold by third parties, usually for more than the official price. Check what's included."
+        }
+      ]
+    },
+    {
+      "id": "brunelleschi-dome",
+      "name": "Brunelleschi's Dome",
+      "city_id": "florence",
+      "time_zone": "Europe/Rome",
+      "official_url": "https://tickets.duomo.firenze.it/en/",
+      "difficulty": "hard",
+      "first_slot": "08:15",
+      "have_ready": [
+        "Account created and signed in on the official site, if it offers one",
+        "Payment card, plus a second one in case the first is declined",
+        "Full names exactly as they appear on each traveler's ID",
+        "Two or three time slots you'd be happy with"
+      ],
+      "backups": [
+        {
+          "kind": "official_ticket",
+          "title": "Other cathedral passes",
+          "detail": "Bell tower and museum, without the dome climb.",
+          "url": "https://tickets.duomo.firenze.it/en/"
+        },
+        {
+          "kind": "official_tour",
+          "title": "Official dome tour",
+          "detail": "Sold by the cathedral itself.",
+          "url": "https://tickets.duomo.firenze.it/en/"
+        },
+        {
+          "kind": "next_release",
+          "title": "Try the next release",
+          "detail": "More days or returned tickets may open later."
+        },
+        {
+          "kind": "resale",
+          "title": "Resale tours",
+          "detail": "Sold by third parties, usually for more than the official price. Check what's included."
+        }
+      ]
+    },
+    {
+      "id": "uffizi",
+      "name": "Uffizi Gallery",
+      "city_id": "florence",
+      "time_zone": "Europe/Rome",
+      "official_url": "https://tickets.uffizi.it/",
+      "difficulty": "moderate",
+      "first_slot": "08:15",
+      "closed_weekdays": [
+        "monday"
+      ],
+      "have_ready": [
+        "Account created and signed in on the official site, if it offers one",
+        "Payment card, plus a second one in case the first is declined",
+        "Full names exactly as they appear on each traveler's ID",
+        "Two or three time slots you'd be happy with"
+      ],
+      "backups": [
+        {
+          "kind": "official_ticket",
+          "title": "Late-afternoon entry",
+          "detail": "Usually easier to get than the morning.",
+          "url": "https://tickets.uffizi.it/"
+        },
+        {
+          "kind": "official_tour",
+          "title": "Official guided visit",
+          "detail": "Check the gallery's own site.",
+          "url": "https://tickets.uffizi.it/"
+        },
+        {
+          "kind": "next_release",
+          "title": "Try the next release",
+          "detail": "More days or returned tickets may open later."
+        },
+        {
+          "kind": "resale",
+          "title": "Resale tours",
+          "detail": "Sold by third parties, usually for more than the official price. Check what's included."
+        }
+      ]
+    },
+    {
+      "id": "sagrada-familia-towers",
+      "name": "Sagrada Família with tower",
+      "city_id": "barcelona",
+      "time_zone": "Europe/Madrid",
+      "official_url": "https://sagradafamilia.org/en/",
+      "difficulty": "hard",
+      "first_slot": "09:00",
+      "have_ready": [
+        "Account created and signed in on the official site, if it offers one",
+        "Payment card, plus a second one in case the first is declined",
+        "Full names exactly as they appear on each traveler's ID",
+        "Two or three time slots you'd be happy with"
+      ],
+      "backups": [
+        {
+          "kind": "official_ticket",
+          "title": "Basilica entry without a tower",
+          "detail": "The interior is the main event.",
+          "url": "https://sagradafamilia.org/en/"
+        },
+        {
+          "kind": "official_tour",
+          "title": "Official guided tour",
+          "detail": "Sold by the basilica itself.",
+          "url": "https://sagradafamilia.org/en/sagrada-familia-guided-tour-towers"
+        },
+        {
+          "kind": "next_release",
+          "title": "Try the next release",
+          "detail": "More days or returned tickets may open later."
+        },
+        {
+          "kind": "resale",
+          "title": "Resale tours",
+          "detail": "Sold by third parties, usually for more than the official price. Check what's included."
+        }
+      ]
+    },
+    {
+      "id": "park-guell",
+      "name": "Park Güell",
+      "city_id": "barcelona",
+      "time_zone": "Europe/Madrid",
+      "official_url": "https://parkguell.barcelona/en/buy-tickets",
+      "difficulty": "moderate",
+      "first_slot": "09:30",
+      "have_ready": [
+        "Account created and signed in on the official site, if it offers one",
+        "Payment card, plus a second one in case the first is declined",
+        "Full names exactly as they appear on each traveler's ID",
+        "Two or three time slots you'd be happy with"
+      ],
+      "backups": [
+        {
+          "kind": "official_ticket",
+          "title": "Early or late entry",
+          "detail": "The edges of the day sell out last.",
+          "url": "https://parkguell.barcelona/en/buy-tickets"
+        },
+        {
+          "kind": "official_tour",
+          "title": "Official guided visit",
+          "detail": "Check the park's own site.",
+          "url": "https://parkguell.barcelona/en/buy-tickets"
+        },
+        {
+          "kind": "next_release",
+          "title": "Try the next release",
+          "detail": "More days or returned tickets may open later."
+        },
+        {
+          "kind": "resale",
+          "title": "Resale tours",
+          "detail": "Sold by third parties, usually for more than the official price. Check what's included."
+        }
+      ]
+    },
+    {
+      "id": "alhambra-nasrid",
+      "name": "Alhambra with Nasrid Palaces",
+      "city_id": "granada",
+      "time_zone": "Europe/Madrid",
+      "official_url": "https://tickets.alhambra-patronato.es/en/",
+      "difficulty": "extreme",
+      "first_slot": "08:30",
+      "have_ready": [
+        "Account created and signed in on the official site, if it offers one",
+        "Payment card, plus a second one in case the first is declined",
+        "Full names exactly as they appear on each traveler's ID",
+        "Two or three time slots you'd be happy with",
+        "Passport or ID number for every traveler"
+      ],
+      "backups": [
+        {
+          "kind": "official_ticket",
+          "title": "Night visit or gardens ticket",
+          "detail": "Separate official tickets.",
+          "url": "https://tickets.alhambra-patronato.es/en/"
+        },
+        {
+          "kind": "official_tour",
+          "title": "Official guided visit",
+          "detail": "Check the official ticket site.",
+          "url": "https://tickets.alhambra-patronato.es/en/"
+        },
+        {
+          "kind": "next_release",
+          "title": "Try the next release",
+          "detail": "More days or returned tickets may open later."
+        },
+        {
+          "kind": "resale",
+          "title": "Resale tours",
+          "detail": "Sold by third parties, usually for more than the official price. Check what's included."
+        }
+      ]
+    },
+    {
+      "id": "anne-frank-house",
+      "name": "Anne Frank House",
+      "city_id": "amsterdam",
+      "time_zone": "Europe/Amsterdam",
+      "official_url": "https://www.annefrank.org/en/museum/tickets/",
+      "difficulty": "extreme",
+      "first_slot": "09:00",
+      "have_ready": [
+        "Account created and signed in on the official site, if it offers one",
+        "Payment card, plus a second one in case the first is declined",
+        "Full names exactly as they appear on each traveler's ID",
+        "Two or three time slots you'd be happy with"
+      ],
+      "backups": [
+        {
+          "kind": "official_ticket",
+          "title": "Ticket with introductory program",
+          "detail": "A separate official ticket type.",
+          "url": "https://www.annefrank.org/en/museum/introductory-program/"
+        },
+        {
+          "kind": "next_release",
+          "title": "Try the next release",
+          "detail": "More days or returned tickets may open later."
+        },
+        {
+          "kind": "resale",
+          "title": "Resale tours",
+          "detail": "Sold by third parties, usually for more than the official price. Check what's included."
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "colosseum-rolling",
+      "sight_id": "colosseum-underground",
+      "label": "Daily release",
+      "official_url": "https://ticketing.colosseo.it/en/",
+      "time_zone": "Europe/Rome",
+      "type": "rolling",
+      "params": {
+        "days_ahead": 30
+      },
+      "source_url": "https://colosseo.it/en/visit/opening-times-and-tickets/",
+      "last_checked": "2026-12-30",
+      "note": "SAMPLE, verify before publishing. Official site says 30 days ahead. No official release hour found, and sites disagree."
+    },
+    {
+      "id": "vatican-rolling",
+      "sight_id": "vatican-museums",
+      "label": "Daily release",
+      "official_url": "https://tickets.museivaticani.va/",
+      "time_zone": "Europe/Rome",
+      "type": "rolling",
+      "params": {
+        "days_ahead": 60,
+        "release_time": "00:00"
+      },
+      "source_url": "https://www.museivaticani.va/content/museivaticani/en.html",
+      "last_checked": null,
+      "note": "SAMPLE, verify before publishing. 60 days and midnight come from third-party sites only."
+    },
+    {
+      "id": "borghese-rolling",
+      "sight_id": "borghese-gallery",
+      "label": "Daily release",
+      "official_url": "https://galleriaborghese.cultura.gov.it/en/visita/info-biglietti/",
+      "time_zone": "Europe/Rome",
+      "type": "rolling",
+      "params": {
+        "days_ahead": 10
+      },
+      "source_url": "https://galleriaborghese.cultura.gov.it/en/visita/info-biglietti/",
+      "last_checked": "2026-12-30",
+      "note": "SAMPLE, verify before publishing. Official site says 10 days ahead. It also says releases that fall on a weekend or holiday move to noon the day before, which these rule types can't express."
+    },
+    {
+      "id": "last-supper-2027-jan-apr",
+      "sight_id": "last-supper",
+      "label": "January to April 2027 block",
+      "official_url": "https://cenacolovinciano.org/en/info/",
+      "time_zone": "Europe/Rome",
+      "type": "block",
+      "params": {
+        "visit_from": "2027-01-01",
+        "visit_to": "2027-04-30",
+        "release_date": "2026-12-10",
+        "time": "12:00"
+      },
+      "source_url": "https://cenacolovinciano.org/en/info/",
+      "last_checked": "2026-12-30",
+      "note": "SAMPLE, verify before publishing. Official notice says December 10, 2026 at 12:00."
+    },
+    {
+      "id": "last-supper-2027-may-aug",
+      "sight_id": "last-supper",
+      "label": "May to August 2027 block",
+      "official_url": "https://cenacolovinciano.org/en/info/",
+      "time_zone": "Europe/Rome",
+      "type": "block",
+      "params": {
+        "visit_from": "2027-05-01",
+        "visit_to": "2027-08-31",
+        "release_date": null,
+        "time": null
+      },
+      "source_url": "https://cenacolovinciano.org/en/info/",
+      "last_checked": "2026-12-30",
+      "note": "SAMPLE, verify before publishing. Not announced yet. The date range is a guess."
+    },
+    {
+      "id": "last-supper-weekly",
+      "sight_id": "last-supper",
+      "label": "Weekly extra tickets",
+      "official_url": "https://cenacolovinciano.org/en/info/",
+      "time_zone": "Europe/Rome",
+      "type": "weekly",
+      "params": {
+        "weekday": "wednesday",
+        "time": "12:00",
+        "weeks_ahead": 1
+      },
+      "source_url": "https://cenacolovinciano.org/en/info/",
+      "last_checked": "2026-12-30",
+      "note": "SAMPLE, verify before publishing. From an older official notice: Wednesdays at noon for the following week."
+    },
+    {
+      "id": "dome-block",
+      "sight_id": "brunelleschi-dome",
+      "label": "Next sales period",
+      "official_url": "https://tickets.duomo.firenze.it/en/",
+      "time_zone": "Europe/Rome",
+      "type": "block",
+      "params": {
+        "visit_from": "2027-01-01",
+        "visit_to": "2027-12-31",
+        "release_date": null,
+        "time": null
+      },
+      "source_url": "https://duomo.firenze.it/en/access-the-monuments",
+      "last_checked": null,
+      "note": "SAMPLE, verify before publishing. No release pattern found. Shown as watching until you confirm one."
+    },
+    {
+      "id": "uffizi-2027",
+      "sight_id": "uffizi",
+      "label": "2027 tickets",
+      "official_url": "https://tickets.uffizi.it/",
+      "time_zone": "Europe/Rome",
+      "type": "block",
+      "params": {
+        "visit_from": "2027-01-01",
+        "visit_to": "2027-12-31",
+        "release_date": "2026-12-14",
+        "time": "09:00"
+      },
+      "source_url": "https://www.coopculture.it/en/products/gli-uffizi-entrance-ticket/",
+      "last_checked": "2026-12-30",
+      "note": "SAMPLE, verify before publishing. The date comes from CoopCulture. The hour is a placeholder."
+    },
+    {
+      "id": "sagrada-rolling",
+      "sight_id": "sagrada-familia-towers",
+      "label": "Daily release",
+      "official_url": "https://sagradafamilia.org/en/",
+      "time_zone": "Europe/Madrid",
+      "type": "rolling",
+      "params": {
+        "days_ahead": 60
+      },
+      "source_url": "https://sagradafamilia.org/en/faqs",
+      "last_checked": null,
+      "note": "SAMPLE, verify before publishing. Third-party sites say two or three months ahead."
+    },
+    {
+      "id": "park-guell-rolling",
+      "sight_id": "park-guell",
+      "label": "Daily release",
+      "official_url": "https://parkguell.barcelona/en/buy-tickets",
+      "time_zone": "Europe/Madrid",
+      "type": "rolling",
+      "params": {
+        "days_ahead": 90
+      },
+      "source_url": "https://parkguell.barcelona/es/node/265",
+      "last_checked": "2026-12-30",
+      "note": "SAMPLE, verify before publishing. Official site says up to three months, entered here as 90 days."
+    },
+    {
+      "id": "alhambra-rolling",
+      "sight_id": "alhambra-nasrid",
+      "label": "Daily release",
+      "official_url": "https://tickets.alhambra-patronato.es/en/",
+      "time_zone": "Europe/Madrid",
+      "type": "rolling",
+      "params": {
+        "days_ahead": 365,
+        "release_time": "00:00"
+      },
+      "source_url": "https://www.alhambra-patronato.es/en/visit/opening-hours-and-prices",
+      "last_checked": null,
+      "note": "SAMPLE, verify before publishing. One year and midnight come from third-party sites only."
+    },
+    {
+      "id": "anne-frank-weekly",
+      "sight_id": "anne-frank-house",
+      "label": "Tuesday release",
+      "official_url": "https://www.annefrank.org/en/museum/tickets/",
+      "time_zone": "Europe/Amsterdam",
+      "type": "weekly",
+      "params": {
+        "weekday": "tuesday",
+        "time": "10:00",
+        "weeks_ahead": 6
+      },
+      "source_url": "https://www.annefrank.org/en/museum/tickets/",
+      "last_checked": "2026-12-30",
+      "note": "SAMPLE, verify before publishing. Official site says Tuesdays at 10:00 for visits six weeks later. Confirm which days each release covers."
+    }
+  ]
+}
